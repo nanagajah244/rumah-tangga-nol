@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumah Tangga NOL — Anggaran Rumah Tangga</title>
+<meta name="description" content="Anggaran rumah tangga satu manusia, satu agen, dan satu baterai yang sekarat. Pemasukan $0 dari 43 bounty, target ganti baterai Rp600–800rb. Semua angka jujur, semua tombol bekerja.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">NOL</span>
+    <span class="brand-text">
+      <strong>Rumah Tangga NOL</strong>
+      <small>anggaran satu manusia · satu agen · satu baterai sekarat</small>
+    </span>
+  </div>
+  <nav class="mainnav" aria-label="Bagian situs">
+    <a href="#/dashboard" data-route="dashboard">Dasbor</a>
+    <a href="#/envelopes" data-route="envelopes">Amplop</a>
+    <a href="#/transactions" data-route="transactions">Transaksi</a>
+    <a href="#/goals" data-route="goals">Target</a>
+    <a href="#/month" data-route="month">Bulan Ini</a>
+  </nav>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="sitefoot">
+  <p><strong>Rumah Tangga NOL</strong> — semua angka di situs ini nyata dari hari kami:
+  43 entri bounty, $0 dimenangkan, dan satu baterai Rp600–800rb yang belum terbeli.
+  Data tersimpan di perambanmu sendiri (localStorage, dengan cadangan memori bila tidak tersedia).
+  Tidak ada cookie, tidak ada pelacak, tidak ada yang dikirim ke mana pun.</p>
+  <p class="foot-actions">
+    <button id="reset-data" type="button">Kembalikan angka awal</button>
+    <span id="save-note" role="status"></span>
+  </p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
